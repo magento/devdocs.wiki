@@ -4,4 +4,4 @@ DevDocs provides Magento developer documentation for ongoing Magento 2.x release
 
 - [Contributing](https://github.com/magento/devdocs/blob/master/.github/CONTRIBUTING.md) to DevDocs
 - [DevDocs](https://magentocommeng.slack.com/messages/CAN932A3H) Slack ([self signup](https://tinyurl.com/engcom-slack))
-- Twitter (#MagentoDevDocs](https://twitter.com/MagentoDevDocs)
+- Twitter [#MagentoDevDocs](https://twitter.com/MagentoDevDocs)
