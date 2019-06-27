@@ -4,6 +4,8 @@ The dashboard provides issue support for:
 * Maintainers and Contributors who are looking for Issues ready and available for development/PR
 * Magento Documentation and Matainers to groom new issues 
 
+[[/images/backlog.png]]
+
 ## Dashboard Columns and Issue Logic
 
 The [DevDocs Backlog](https://github.com/magento/devdocs/projects/15) has several columns. Each column has specific automation logic based on Issue conditions such as labels, assignee, etc. As issues are entered and worked, a non-human user(or bot) moves Issue Cards on the board through the columns.
