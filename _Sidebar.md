@@ -9,7 +9,7 @@
 
 * [Backlog](https://github.com/magento/devdocs/projects/15)
 * [Processing PRs](https://github.com/magento/devdocs/projects/13)
-* [GraphQL/REST/SOP](https://github.com/magento/devdocs/projects/5)
+* [GraphQL/REST/SOAP](https://github.com/magento/devdocs/projects/5)
 ***
 ### Builds
 
