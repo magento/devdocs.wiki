@@ -2,8 +2,6 @@ The following sections provide simple formats for content. For additional format
 
 For an example of documentation using multiple Markdown formats, see the following: Managing Sources in [HTML](https://docs.magento.com/m2/ce/user_guide/catalog/inventory-sources.html) and [source code](https://git.corp.adobe.com/raw/magento-docs/merchdocs/master/src/catalog/inventory-sources.md?token=AABtr9RpfUrIaVNlx6Lp-j0IqGzv10ptks5dHkD6wA%3D%3D).
 
-[[/images/markdown-example.png]]
-
 ## Front matter
 
 Every file begins with front matter or metadata for your content. This information includes:
