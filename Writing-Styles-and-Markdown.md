@@ -112,7 +112,7 @@ Example code for images in an `images` folder in the same folder location:
 To highlight content in an info box, use an info note. It adds a blue box and an info icon. Change `info` to `tip` or `warning` for those formats.
 
 ```
-{:.bs-callout .bs-callout-info}
+{:.bs-callout-info}
 Note content
 ```
 
