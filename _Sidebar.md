@@ -23,3 +23,7 @@
 * [Commerce User Guide](https://docs.magento.com/m2/ee/user_guide)
 * [B2B User Guide](https://docs.magento.com/m2/ee/user_guide)
 * [Technical Resources](https://magento.com/technical-resources)
+***
+### Templates
+
+* [Magento module README.md](https://github.com/magento/devdocs/wiki/Magento-module-README.md)
