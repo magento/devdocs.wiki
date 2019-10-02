@@ -4,7 +4,7 @@ We are using [markdownlint](https://github.com/markdownlint/markdownlint) to imp
 
 Our goal is to implement all rules by the end of 2019.
 
-Rules must be implemented in chronological order:
+Rules must be implemented in numerical order:
 
 > We have implemented a few rules out of order (MD040) and discovered that the tests do not catch all errors when there are multiple unresolved errors that surround it.
 
