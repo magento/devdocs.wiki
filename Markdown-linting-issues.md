@@ -34,7 +34,7 @@ Follow these guidelines when working on an issue:
 - Review [groomed markdown linting issues](https://github.com/magento/devdocs/projects/15?card_filter_query=markdown+linting+label%3A%22groomed%22). 
 - Add a comment to the issue asking us to assign it to you. Multiple contributors may be assigned to the same issue.
 - Check out the designated integration branch (included in issue description) and run tests locally (`rake test:md`) to see what errors still need to be resolved.
-- Add a comment to the issue stating which directories you are currently working on (based on errors reported in a local test). Limit your claims to one directory at a time.
+- Add a comment to the issue stating which directories you are currently working on (based on errors reported in a local test). Limit your claims to one directory at a time. It is ok to claim both 2.2 and 2.3 versions of a directory at the same time.
 - Create your working branch from the designated integration branch.
 - Limit PRs to approximately 15 files at a time. This makes it easier to review and approve.
 - Resolve all errors in the directories that you have claimed, even if it takes multiple PRs to do so.
