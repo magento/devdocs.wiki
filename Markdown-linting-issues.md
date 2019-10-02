@@ -2,7 +2,7 @@ We are using [markdownlint](https://github.com/markdownlint/markdownlint) to imp
 
 ## Rules
 
-Our goals is to implement all rules by the end of 2019.
+Our goal is to implement all rules by the end of 2019.
 
 Rules must be implemented in chronological order:
 
