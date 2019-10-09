@@ -12,8 +12,8 @@ The following issues in the `magento/devdocs` repo track rules that require manu
 
 > Do NOT start working on issues that do not have the `groomed` label. Issues that do not have the `groomed` label are not ready for development.
 
-- [5240](https://github.com/magento/devdocs/issues/5240): MD001
-- [5241](https://github.com/magento/devdocs/issues/5241): MD004
+- ~[5240](https://github.com/magento/devdocs/issues/5240): MD001~
+- ~[5241](https://github.com/magento/devdocs/issues/5241): MD004~
 - [5242](https://github.com/magento/devdocs/issues/5242): MD005
 - [5243](https://github.com/magento/devdocs/issues/5243): MD006
 - [5244](https://github.com/magento/devdocs/issues/5244): MD007
