@@ -2,15 +2,11 @@
 
 Magento is a modular system and any external developer would like to have at least short overview of each module explaining functionality of a module and details that developer should know about it.
 
-This article contains recommendations for Magento teams about typical README.md content.
-
-Standard Template: usage guidelines
-
- We have a , but ideally each writer will work with their dev team to review, and if needed to modify and perfect the READMEs used by their dev teams.
+This article contains recommendations for Magento contributors about typical README.md content.
 
 # Why do you need to follow a template
 
-Each README.md will be published in Module Reference Guide (MRG) [https://devdocs.magento.com/guides/v2.3/mrg/intro.html](https://devdocs.magento.com/guides/v2.3/mrg/intro.html) without changes. Devdocs team uses markdown based software to generate the devodcs site, that is why special formatting must be followed (headings, lists etc).
+Each README.md will be published in [Module Reference Guide (MRG)](https://devdocs.magento.com/guides/v2.3/mrg/intro.html) without changes. Devdocs team uses Markdown based software to generate the devdodcs website, that is why special formatting must be followed (headings, lists etc).
 
 # General principles
 
@@ -19,8 +15,6 @@ Each Magento module must contain README.md.
 Each README must follow formatting described in this article.
 
 Each README must contain informational structure described in this article.
-
-The team responsible for a module is also responsible for the module README. Devdocs team always open for any questions about format, review, information architecture.
 
 Use examples from [Module reference Guides](https://devdocs.magento.com/guides/v2.3/mrg/ee/BundleStaging.html).
 
@@ -189,8 +183,6 @@ Add any important details that cannot be added to previous sections.
 
 If there is nothing to tell about, just skip this section.
 
-See [https://devdocs.magento.com/guides/v2.3/mrg/ee/Staging.html#additional-information](https://devdocs.magento.com/guides/v2.3/mrg/ee/Staging.html#additional-information) for more complex example.
-
 ```
 ## Additional information
 
@@ -212,7 +204,7 @@ cron group configuration can be set in `etc/crontab.xml`.
 
 When update is applied, the indexer handles it according to the actual indexing mode. In a preview mode, indexing is not applied. Data is loaded for the open page only.
 
-[Learn more about indexing in Magento.](https://devdocs.magento.com/guides/v2.3/mrg/indexing.html)
+[Learn more about indexing in Magento.](https://devdocs.magento.com/guides/v2.3/extension-dev-guide/indexing.html)
 
 ### Data migration
 
