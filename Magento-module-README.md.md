@@ -1,5 +1,3 @@
-<!-- # Purpose
-
 Magento is a modular system and any external developer would like to have at least short overview of each module explaining functionality of a module and details that developer should know about it.
 
 This article contains recommendations for Magento contributors about typical README.md content.
@@ -16,9 +14,7 @@ Each README must follow formatting described in this article.
 
 Each README must contain informational structure described in this article.
 
-Use examples from [Module reference Guides](https://devdocs.magento.com/guides/v2.3/mrg/ee/BundleStaging.html).
-
-Be sure that you use corresponding version of documentation in your devdocs links: 2.2 documentation for 2.2 READMEs, 2.3 documentation for 2.3 READMEs. -->
+Make sure that you use corresponding version of documentation in your devdocs links: 2.2 documentation for 2.2 READMEs, 2.3 documentation for 2.3 READMEs.
 
 # Title and overview
 
