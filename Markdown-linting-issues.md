@@ -21,7 +21,7 @@ The following issues in the `magento/devdocs` repo track rules that require manu
 - ~[5246](https://github.com/magento/devdocs/issues/5246): MD018~
 - ~[5247](https://github.com/magento/devdocs/issues/5247): MD023~
 - ~[5248](https://github.com/magento/devdocs/issues/5248): MD029~
-- [5249](https://github.com/magento/devdocs/issues/5249): MD030
+- ~[5249](https://github.com/magento/devdocs/issues/5249): MD030~
 - [5250](https://github.com/magento/devdocs/issues/5250): MD032
 - [5251](https://github.com/magento/devdocs/issues/5251): MD036
 - ~[5252](https://github.com/magento/devdocs/issues/5252): MD040~
