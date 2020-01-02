@@ -71,6 +71,6 @@ The Magento Documentation team and Maintainers will add labels for the release l
 
 ### Small Changes
 
-The Magento Documentation team and Maintainers determine if a PR qualifies as a "small change". Typically, small changes are editorial in nature and do not require a significant amount of verification or intervention. 
+The Magento Documentation team and Maintainers determine if a PR qualifies as a "small change". Typically, small changes are editorial and/or technical in nature and do not require a significant amount of verification or intervention (such as editing tables or significant new content). 
 
 We merge all PRs with the small changes label into a single PR that is reviewed, tested, and merged to the `master` branch. This process reduces testing time and speeds up merges to DevDocs. You still receive contribution points for your PR work.
