@@ -10,7 +10,6 @@
 * [Backlog](https://github.com/magento/devdocs/projects/15)
 * [Processing PRs](https://github.com/magento/devdocs/projects/16)
 * [GraphQL/REST/SOAP](https://github.com/magento/devdocs/projects/5)
-* [Markdown linting issues](https://github.com/magento/devdocs/wiki/Markdown-linting-issues)
 ***
 ### Builds
 
