@@ -4,6 +4,7 @@
 * [Writing Styles and Markdown](https://github.com/magento/devdocs/wiki/Writing-Styles-and-Markdown)
 * [Pull Request Process](https://github.com/magento/devdocs/wiki/Pull-Request-Process)
 * [DevDocs Issues Backlog guide](https://github.com/magento/devdocs/wiki/DevDocs-Issues-Backlog)
+* [Testing](https://github.com/magento/devdocs/wiki/Testing)
 * [Troubleshooting](https://github.com/magento/devdocs/wiki/Troubleshooting)
 ***
 ### Projects
