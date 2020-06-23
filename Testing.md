@@ -63,6 +63,18 @@ The output contains dependencies with and without namespaces. The tasks without 
 
 Each time you run the project for a live preview with `rake preview` or `rake preview:all` commands, the project is run in a serving mode by `bin/jekyll serve` command with appropriate options. This mode triggers a hook [_checks/html_check_hook.rb][] that executes HTML checking after each cycle of regeneration. The hook is enabled by the `check_links` configuration flag in `_config.yml`, and can be controlled using `_config.local.yml` locally when the project is run with `rake preview`. NOTE: All the patterns excluded in `_config.local.yml` are automatically excluded from HTML checking. `_config.local.yml` is in play only when running with `rake preview`.
 
+# GitHub checks
+
+GitHub checks are required for a pull request to succeed for ensuring quality of the content.
+
+## Markdown linting test
+
+On each new commit on a pull request, GitHub runs a [Markdown linting test][] workflow to ensure Markdown formatting in the contributed content. The workflow is defined in [.github/workflows/main.yml][], which is run by [GitHub Actions][].
+
+## Jenkins
+
+The Jenkins check ensures that the content introduced in a pull request is not breaking the site. It runs a Jenkins job in an internal Magento infrastructure. This check is triggered by `running tests` comment from a Magento Documentation team member. This is usually done when the pull request is ready for merging.
+
 [Rakefile]: https://github.com/magento/devdocs/blob/master/Rakefile
 [rakelib]: https://github.com/magento/devdocs/tree/master/rakelib
 [rakelib/test.rake]: https://github.com/magento/devdocs/blob/master/rakelib/test.rake
@@ -71,3 +83,6 @@ Each time you run the project for a live preview with `rake preview` or `rake pr
 [mdl]: https://github.com/markdownlint/markdownlint
 [_config.checks.yml]: https://github.com/magento/devdocs/blob/master/_config.checks.yml
 [_checks/html_check_hook.rb]: https://github.com/magento/devdocs/blob/master/_checks/html_check_hook.rb
+[Markdown linting test]: https://github.com/magento/devdocs/actions?query=workflow%3A%22Markdown+linting+test%22
+[GitHub Actions]: https://github.com/features/actions
+[.github/workflows/main.yml]: https://github.com/magento/devdocs/blob/master/.github/workflows/main.yml
