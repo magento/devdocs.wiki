@@ -59,6 +59,10 @@ $ rake test --dry-run
 
 The output contains dependencies with and without namespaces. The tasks without namespaces are declared at the Rakefile, and the tasks with a `test` namespace are declared at the [rakelib/test.rake][] file .
 
+# Live testing
+
+Each time you run the project for a live preview with `rake preview` or `rake preview:all` commands, the project is run in a serving mode by `bin/jekyll serve` command with appropriate options. This mode triggers a hook [_checks/html_check_hook.rb][] that executes HTML checking after each cycle of regeneration. The hook is enabled by the `check_links` configuration flag in `_config.yml`, and can be controlled using `_config.local.yml` locally when the project is run with `rake preview`. NOTE: All the patterns excluded in `_config.local.yml` are automatically excluded from HTML checking. `_config.local.yml` is in play only when running with `rake preview`.
+
 [Rakefile]: https://github.com/magento/devdocs/blob/master/Rakefile
 [rakelib]: https://github.com/magento/devdocs/tree/master/rakelib
 [rakelib/test.rake]: https://github.com/magento/devdocs/blob/master/rakelib/test.rake
@@ -66,3 +70,4 @@ The output contains dependencies with and without namespaces. The tasks without 
 [_checks/styles/style-rules-prod]: https://github.com/magento/devdocs/blob/master/_checks/styles/style-rules-prod
 [mdl]: https://github.com/markdownlint/markdownlint
 [_config.checks.yml]: https://github.com/magento/devdocs/blob/master/_config.checks.yml
+[_checks/html_check_hook.rb]: https://github.com/magento/devdocs/blob/master/_checks/html_check_hook.rb
