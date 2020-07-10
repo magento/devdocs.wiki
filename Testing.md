@@ -11,7 +11,7 @@ To see all available tasks, run `rake --tasks` for shorten descriptions, or `rak
 
 ## rake check
 
-Runs local tests before you commit your changes. It check only uncommitted files:
+This task verifies uncommitted files. It is useful when checking only changed files before you commit your changes.
 - Markdown files are checked for correspondence to Markdown formatting style declared in rules at [_checks/styles/style-rules-dev][]. We use the **mdl** tool for this (https://github.com/markdownlint/markdownlint).
 - Images are checked for optimization with the **image_optim** tool (https://github.com/toy/image_optim).
 
@@ -32,6 +32,8 @@ $ rake --dry-run check
 The output demonstrates that all dependencies are declared with a `check` namespace. All namespaces are declared in separate `.rake` files at the [rakelib][] directory.
 
 ## rake test
+
+This task verifies Markdown and HTML syntax and checks internal links on all files within a repository (i.e **committed** files [for more details on different areas, refer to [What is Git?](https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F)]). 
 
 Runs the Markdown linter ([mdl][]) to check if content of the committed `.md` files satisfies rules defined in the [_checks/styles/style-rules-prod][] file. If no Markdown issues were found, the task cleans the local site after last build, runs a new build, and checks HTML using `html-proofer` (https://github.com/gjtorikian/html-proofer) configured at [_config.checks.yml][]. It will generate and launch a report about HTML check. The report will be stored at the `tmp/.htmlproofer` directory in both Markdown and HTML formats.
 
