@@ -44,3 +44,12 @@ rake multirepo:reinit
 ```
 
 CAUTION: `multirepo:reinit` will remove all the directories and associated git repositories listed in Docfile.
+
+## `Psych::SyntaxError` when running commands to preview or build the site
+
+[Psych](https://github.com/ruby/psych) is a YAML parser and emitter. `Psych::SyntaxError` points to the file with invalid [YAML](https://yaml.org/) syntax.
+```
+(.../devdocs/src/_data/whats-new.yml): did not find expected key while parsing a block mapping at line 5070 column 3 (Psych::SyntaxError)
+```
+
+YAML linter or validator can help with this.
