@@ -1,5 +1,3 @@
-# Symlinks
-
 DevDocs uses symlinks to inherit content from a previous minor version for topics that have not been affected by new releases. For example, `src/guides/v2.4/hello-world.md` file can be a symlink of the `src/guides/v2.3/hello-world.md`. So that any changes in the 2.3 version of the topic would automatically be applied to the 2.4 version of the topic.
 
 To help with managing symlink links, DevDocs has implemented helper rake tasks. You can list them using the `rake -D symlink` command:
