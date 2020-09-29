@@ -33,4 +33,4 @@ drwxr-xr-x   9 dmytroshevtsov  staff   288 Jul  8 14:47 comp-mgr
 ...
 ```
 
-In the example above `bk-get-started-magento.md` is a symlink of the `../v2.3/bk-get-started-magento.md` file.
+In the above example, `bk-get-started-magento.md` is a symlink of the `../v2.3/bk-get-started-magento.md` file.
