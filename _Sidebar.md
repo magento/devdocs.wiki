@@ -5,6 +5,7 @@
 * [Pull Request Process](https://github.com/magento/devdocs/wiki/Pull-Request-Process)
 * [DevDocs Issues Backlog guide](https://github.com/magento/devdocs/wiki/DevDocs-Issues-Backlog)
 * [Testing](https://github.com/magento/devdocs/wiki/Testing)
+* [Symlinks](https://github.com/magento/devdocs/wiki/Symlinks)
 * [Troubleshooting](https://github.com/magento/devdocs/wiki/Troubleshooting)
 ***
 ### Projects
