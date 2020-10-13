@@ -8,4 +8,5 @@ We've asked the internal team responsible for that repo to make the archive publ
 * Determine which references can be removed
 * Determine which references cannot be removed and should be replaced with embedded code samples from the repo
 * Validate that the code samples that will be embedded in devdocs work with the latest supported Magento release line (>=2.3.x)
-* Determine which references cannot be replaced with embedded code samples from the repo
+* Embed code samples in devdocs
+* Identofy which references cannot be replaced with embedded code samples from the repo and determine next steps
