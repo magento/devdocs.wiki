@@ -4,7 +4,7 @@ We've asked the internal team responsible for that repo to make the archive publ
 
 ## Proposed solution
 
-* Identify all references to magento/magento2-samples in the devdocs project
+* Identify all references to [magento2-samples](https://github.com/magento/magento2-samples) in the devdocs project
 * Determine which references can be removed
 * Determine which references cannot be removed and should can be replaced with embedded code samples from the repo
 * Validate that the code samples that will be embedded in devdocs work with the latest supported Magento release line (>=2.3.x)
