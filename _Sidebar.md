@@ -28,6 +28,7 @@
 * [Commerce User Guide](https://docs.magento.com/m2/ee/user_guide)
 * [B2B User Guide](https://docs.magento.com/m2/ee/user_guide)
 * [Technical Resources](https://magento.com/technical-resources)
+* [Test Link](http:www.cnn.com)
 ***
 ### Templates
 
