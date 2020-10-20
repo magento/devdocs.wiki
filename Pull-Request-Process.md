@@ -23,7 +23,9 @@ Submit your PRs directly from your fork. We receive your PR directly to the [Dev
     - If updating code examples and docs, include links to the Magento 2 source code.
     - Include URLs to existing DevDocs pages you are updating. 
 
-1. Add a `whatsnew` to your PR. At the bottom of the PR, add `whatsnew` immediately followed by a sentence explaining your change and a link to the affected topic. Often, the information you add to the `whatsnew` is the same description you add in the PR, with the addition of a docs topic link--You can simply copy your PR description and add a link and more context to complete your `whatsnew` addition! 
+1. Add any applicable labels to your PR, including `Editorial`, `New topic`, `Major update`, or `Technical`, depending on the type of revision you are submitting.
+
+1. If your PR fulfills the criteria for adding a `New topic`, `Major update`, or `Technical` label, add a `whatsnew` to your PR. At the bottom of the PR, add `whatsnew` immediately followed by a sentence explaining your change and a link to the affected topic. Often, the information you add to the `whatsnew` is the same description you add in the PR, with the addition of a docs topic link--You can simply copy your PR description and add a link and more context to complete your `whatsnew` addition! 
 
     Example:
 
