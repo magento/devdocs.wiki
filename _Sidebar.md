@@ -23,10 +23,8 @@
 ***
 ### Documentation
 
-* [DevDocs](https://devdocs.magento.com)
-* [Open Source User Guide](https://docs.magento.com/m2/ce/user_guide)
-* [Commerce User Guide](https://docs.magento.com/m2/ee/user_guide)
-* [B2B User Guide](https://docs.magento.com/m2/ee/user_guide)
+* [DevDocs (developer docs)](https://devdocs.magento.com)
+* [MerchDocs (user guide)](https://docs.magento.com/user-guide/)
 * [Technical Resources](https://magento.com/technical-resources)
 ***
 ### Templates
