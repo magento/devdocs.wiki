@@ -23,6 +23,7 @@
 ***
 ### Documentation
 
+* [Project conventions](https://github.com/magento/devdocs/wiki/Project-conventions)
 * [DevDocs (developer docs)](https://devdocs.magento.com)
 * [MerchDocs (user guide)](https://docs.magento.com/user-guide/)
 * [Technical Resources](https://magento.com/technical-resources)
