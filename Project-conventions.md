@@ -19,4 +19,4 @@ We currently store some downloadable binary files at `https://devdocs.magento.co
 
 In the past, contributors added binary files to this repository so that they would be available as downloads on [devdocs.magento.com](https://devdocs.magento.com) because they had no other place to put them; causing this repository to become a sort of dumping ground. Once uploaded to the site, these files were quickly forgotten by contributors and became outdated, used on inordinate amount of storage, and increased latency during git operations that adversely impacted CI/CD for the site.
 
-In response, we established a new policy to force contributors to find appropriate hosting solutions for their binary files so that we could externally link to them from the DevDocs site. See pull request [#6828](https://github.com/magento/devdocs/pull/6828).
+In response, we established a new policy to force contributors to find appropriate hosting solutions for their binary files so that we could externally link to them from the DevDocs site. See pull requests [#6828](https://github.com/magento/devdocs/pull/6828) and [#8239](https://github.com/magento/devdocs/pull/8239).
