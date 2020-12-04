@@ -4,7 +4,7 @@ This article contains recommendations for Magento contributors about typical REA
 
 # Why do you need to follow a template
 
-Each README.md will be published in [Module Reference Guide (MRG)](https://devdocs.magento.com/guides/v2.3/mrg/intro.html) without changes. Devdocs team uses Markdown based software to generate the devdodcs website, that is why special formatting must be followed (headings, lists etc).
+Each README.md will be published in [Module Reference Guide (MRG)](https://devdocs.magento.com/guides/v2.4/mrg/intro.html) without changes. Devdocs team uses Markdown based software to generate the devdodcs website, that is why special formatting must be followed (headings, lists etc).
 
 # General principles
 
@@ -14,7 +14,7 @@ Each README must follow formatting described in this article.
 
 Each README must contain informational structure described in this article.
 
-Make sure that you use corresponding version of documentation in your devdocs links: 2.2 documentation for 2.2 READMEs, 2.3 documentation for 2.3 READMEs.
+Make sure that you use corresponding version of documentation in your devdocs links: 2.3 documentation for 2.3 READMEs, 2.4 documentation for 2.4 READMEs.
 
 # Title and overview
 
@@ -47,7 +47,7 @@ If there is nothing to tell about, just skip this section.
 
 The Magento_ConfigurableProductStaging module makes irreversible changes in a database during installation. You cannot disable or uninstall this module.
 
-For information about a module installation in Magento 2, see [Enable or disable modules](https://devdocs.magento.com/guides/v2.3/install-gde/install/cli/install-cli-subcommands-enable.html).
+For information about a module installation in Magento 2, see [Enable or disable modules](https://devdocs.magento.com/guides/v2.4/install-gde/install/cli/install-cli-subcommands-enable.html).
 ```
 
 ## Structure
@@ -63,7 +63,7 @@ If there is nothing to tell about, just skip this section.
 
 `Customers/` - the directory that declares Customers metadata used by the module.
 
-For information about a typical file structure of a module in Magento 2, see [Module file structure](https://devdocs.magento.com/guides/v2.3/extension-dev-guide/build/module-file-structure.html#module-file-structure).
+For information about a typical file structure of a module in Magento 2, see [Module file structure](https://devdocs.magento.com/guides/v2.4/extension-dev-guide/build/module-file-structure.html#module-file-structure).
 ```
 
 ## Extensibility
@@ -75,9 +75,9 @@ If there is nothing to tell about, just skip this section.
 ```
 ## Extensibility
 
-Extension developers can interact with the Magento_ConfigurableProductStaging module. For more information about the Magento extension mechanism, see [Magento plug-ins](https://devdocs.magento.com/guides/v2.3/extension-dev-guide/plugins.html).
+Extension developers can interact with the Magento_ConfigurableProductStaging module. For more information about the Magento extension mechanism, see [Magento plug-ins](https://devdocs.magento.com/guides/v2.4/extension-dev-guide/plugins.html).
 
-[The Magento dependency injection mechanism](https://devdocs.magento.com/guides/v2.3/extension-dev-guide/depend-inj.html) enables you to override the functionality of the Magento_ConfigurableProductStaging module.
+[The Magento dependency injection mechanism](https://devdocs.magento.com/guides/v2.4/extension-dev-guide/depend-inj.html) enables you to override the functionality of the Magento_ConfigurableProductStaging module.
 ```
 
 ### Events
@@ -98,7 +98,7 @@ The module dispatches the following events:
    - `controller` is a hydrator object (`\Magento\CatalogStaging\Model\Product\Hydrator`).
    - `product` is a product object (`\Magento\Catalog\Model\Product` class.
 
-For information about an event in Magento 2, see [Events and observers](https://devdocs.magento.com/guides/v2.3/extension-dev-guide/events-and-observers.html#events).
+For information about an event in Magento 2, see [Events and observers](https://devdocs.magento.com/guides/v2.4/extension-dev-guide/events-and-observers.html#events).
 ```
 
 ### Layouts
@@ -114,7 +114,7 @@ If there is nothing to tell about, just skip this section.
 
 The module introduces layout handles in the `view/adminhtml/layout` directory.
 
-For more information about a layout in Magento 2, see the [Layout documentation](https://devdocs.magento.com/guides/v2.3/frontend-dev-guide/layouts/layout-overview.html).
+For more information about a layout in Magento 2, see the [Layout documentation](https://devdocs.magento.com/guides/v2.4/frontend-dev-guide/layouts/layout-overview.html).
 ```
 
 ### UI components
@@ -128,7 +128,7 @@ If there is nothing to tell about, just skip this section.
 
 You can extend product and category updates using the configuration files located in the `view/adminhtml/ui_component` directory.
 
-For information about a UI component in Magento 2, see [Overview of UI components](https://devdocs.magento.com/guides/v2.3/ui_comp_guide/bk-ui_comps.html).
+For information about a UI component in Magento 2, see [Overview of UI components](https://devdocs.magento.com/guides/v2.4/ui_comp_guide/bk-ui_comps.html).
 ```
 
 ### Public APIs
@@ -168,9 +168,9 @@ If there is nothing to tell about, just skip this section.
  - change status and state of an order according to performed actions
  - notify the customer of a new shipment document
  
-[Learn detailed description of the Magento_Sales API.](https://devdocs.magento.com/guides/v2.3/mrg/ce/Sales/services.html)
+[Learn detailed description of the Magento_Sales API.](https://devdocs.magento.com/guides/v2.4/mrg/ce/Sales/services.html)
  
-For information about a public API in Magento 2, see [Public interfaces & APIs](https://devdocs.magento.com/guides/v2.3/extension-dev-guide/api-concepts.html).
+For information about a public API in Magento 2, see [Public interfaces & APIs](https://devdocs.magento.com/guides/v2.4/extension-dev-guide/api-concepts.html).
 ```
 
 ## Additional information
@@ -182,7 +182,7 @@ If there is nothing to tell about, just skip this section.
 ```
 ## Additional information
 
-For information about significant changes in patch releases, see [2.3.x Release information](https://devdocs.magento.com/guides/v2.3/release-notes/bk-release-notes.html).
+For information about significant changes in patch releases, see [Release information](https://devdocs.magento.com/guides/v2.4/release-notes/bk-release-notes.html).
 
 ### cron options
 
@@ -194,13 +194,13 @@ cron group configuration can be set in `etc/crontab.xml`.
 
 -   `staging_synchronize_entities_period` – each period of time checks if start or end dates of a campaign have been changed. If it finds any changes, it applies same changes to all updates dependent from the campaign.
 
-[Learn how to configure and run cron in Magento.](https://devdocs.magento.com/guides/v2.3/config-guide/cli/config-cli-subcommands-cron.html)
+[Learn how to configure and run cron in Magento.](https://devdocs.magento.com/guides/v2.4/config-guide/cli/config-cli-subcommands-cron.html)
 
 ### Indexes and indexing modes
 
 When update is applied, the indexer handles it according to the actual indexing mode. In a preview mode, indexing is not applied. Data is loaded for the open page only.
 
-[Learn more about indexing in Magento.](https://devdocs.magento.com/guides/v2.3/extension-dev-guide/indexing.html)
+[Learn more about indexing in Magento.](https://devdocs.magento.com/guides/v2.4/extension-dev-guide/indexing.html)
 
 ### Data migration
 
@@ -228,29 +228,29 @@ The Magento_ConfigurableProductStaging module is a part of the staging functiona
 
 The Magento_ConfigurableProductStaging module makes irreversible changes in a database during installation. You cannot disable or uninstall this module.
 
-For information about a module installation in Magento 2, see [Enable or disable modules](https://devdocs.magento.com/guides/v2.3/install-gde/install/cli/install-cli-subcommands-enable.html).
+For information about a module installation in Magento 2, see [Enable or disable modules](https://devdocs.magento.com/guides/v2.4/install-gde/install/cli/install-cli-subcommands-enable.html).
 
 ## Extensibility
 
-Extension developers can interact with the Magento_ConfigurableProductStaging module. For more information about the Magento extension mechanism, see [Magento plug-ins](https://devdocs.magento.com/guides/v2.3/extension-dev-guide/plugins.html).
+Extension developers can interact with the Magento_ConfigurableProductStaging module. For more information about the Magento extension mechanism, see [Magento plug-ins](https://devdocs.magento.com/guides/v2.4/extension-dev-guide/plugins.html).
 
-[The Magento dependency injection mechanism](https://devdocs.magento.com/guides/v2.3/extension-dev-guide/depend-inj.html) enables you to override the functionality of the Magento_ConfigurableProductStaging module.
+[The Magento dependency injection mechanism](https://devdocs.magento.com/guides/v2.4/extension-dev-guide/depend-inj.html) enables you to override the functionality of the Magento_ConfigurableProductStaging module.
 
 ### Layouts
 
 The module introduces layout handles in the `view/adminhtml/layout` directory.
 
-For more information about a layout in Magento 2, see the [Layout documentation](https://devdocs.magento.com/guides/v2.3/frontend-dev-guide/layouts/layout-overview.html).
+For more information about a layout in Magento 2, see the [Layout documentation](https://devdocs.magento.com/guides/v2.4/frontend-dev-guide/layouts/layout-overview.html).
 
 ### UI components
 
 You can extend product and category updates using the UI components located in the `view/adminhtml/ui_component` directory.
 
-For information about a UI component in Magento 2, see [Overview of UI components](https://devdocs.magento.com/guides/v2.3/ui_comp_guide/bk-ui_comps.html).
+For information about a UI component in Magento 2, see [Overview of UI components](https://devdocs.magento.com/guides/v2.4/ui_comp_guide/bk-ui_comps.html).
 
 ## Additional information
 
-For information about significant changes in patch releases, see [2.3.x Release information](https://devdocs.magento.com/guides/v2.3/release-notes/bk-release-notes.html).
+For information about significant changes in patch releases, see [Release information](https://devdocs.magento.com/guides/v2.4/release-notes/bk-release-notes.html).
 ```
 
 ## Example of a list
