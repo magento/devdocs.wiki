@@ -1,4 +1,4 @@
-# check/test
+# Check vs test
 
 In the Ruby-based Magento documentation projects, the content testing is implemented using `rake` tasks (https://github.com/ruby/rake). There are basic tasks `check` and `test`, whereas each runs prerequisite tasks that run actual tests.
 
