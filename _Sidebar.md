@@ -1,9 +1,9 @@
 ### Contribution Guide
 
 * [Contributing](https://github.com/magento/devdocs/blob/master/.github/CONTRIBUTING.md)
-* [Writing Styles and Markdown](https://github.com/magento/devdocs/wiki/Writing-Styles-and-Markdown)
-* [Pull Request Process](https://github.com/magento/devdocs/wiki/Pull-Request-Process)
-* [DevDocs Issues Backlog guide](https://github.com/magento/devdocs/wiki/DevDocs-Issues-Backlog)
+* [Writing styles and Markdown](https://github.com/magento/devdocs/wiki/Writing-Styles-and-Markdown)
+* [Pull request process](https://github.com/magento/devdocs/wiki/Pull-Request-Process)
+* [DevDocs issues backlog guide](https://github.com/magento/devdocs/wiki/DevDocs-Issues-Backlog)
 * [Testing](https://github.com/magento/devdocs/wiki/Testing)
 * [Symlinks](https://github.com/magento/devdocs/wiki/Symlinks)
 * [Troubleshooting](https://github.com/magento/devdocs/wiki/Troubleshooting)
@@ -26,7 +26,7 @@
 * [Project conventions](https://github.com/magento/devdocs/wiki/Project-conventions)
 * [DevDocs (developer docs)](https://devdocs.magento.com)
 * [MerchDocs (user guide)](https://docs.magento.com/user-guide/)
-* [Technical Resources](https://magento.com/technical-resources)
+* [Technical resources](https://magento.com/technical-resources)
 ***
 ### Templates
 
