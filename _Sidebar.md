@@ -6,6 +6,7 @@
 * [DevDocs issues backlog guide](https://github.com/magento/devdocs/wiki/DevDocs-Issues-Backlog)
 * [Testing](https://github.com/magento/devdocs/wiki/Testing)
 * [Symlinks](https://github.com/magento/devdocs/wiki/Symlinks)
+* [Variables](https://github.com/magento/devdocs/wiki/Variables)
 * [Troubleshooting](https://github.com/magento/devdocs/wiki/Troubleshooting)
 ***
 ### Projects
