@@ -25,9 +25,11 @@ Every change of a markdown file automatically triggers a rebuild of the document
 
 1. Press `Ctrl+C` in the serve terminal to stop the server.
 
+## Access the container
+
 **To access the container command line**:
 
-1. Open a new terminal and change to the `devdocs` directory.
+1. While the server is running, open a new terminal and change to the `devdocs` directory.
 
 1. Find and copy your container ID.
 
@@ -35,7 +37,7 @@ Every change of a markdown file automatically triggers a rebuild of the document
    docker ps
    ```
 
-1. Access the container's `/srv/jekyll #` shell in interactive mode.
+1. Access the container's `/srv/jekyll #` shell in interactive mode using your container ID.
 
    ```
    docker exec -it <container-id> /bin/sh
@@ -47,7 +49,10 @@ Every change of a markdown file automatically triggers a rebuild of the document
    /srv/jekyll # rake check:mdl
    ```
 
+   See the [Testing topic](https://github.com/magento/devdocs/wiki/Testing) for more utilities.
+
 1. Use `exit` to close the interactive shell.
 
 > **NOTE:**
 > The DevDocs project uses custom `rake` tooling and plugins that may not be supported in the Docker image.
+
