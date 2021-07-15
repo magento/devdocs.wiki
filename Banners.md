@@ -1,0 +1,1 @@
+All the banners are defined in a layout `src/_includes/layout/page-header.html`. Read the layout file for the examples of how to use it.
