@@ -7,6 +7,7 @@
 * [Testing](https://github.com/magento/devdocs/wiki/Testing)
 * [Symlinks](https://github.com/magento/devdocs/wiki/Symlinks)
 * [Variables](https://github.com/magento/devdocs/wiki/Variables)
+* [Banners](https://github.com/magento/devdocs/wiki/Banners)
 * [Troubleshooting](https://github.com/magento/devdocs/wiki/Troubleshooting)
 ***
 ### Projects
