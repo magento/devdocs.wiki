@@ -59,3 +59,11 @@ A topic can have simple Liquid variables. For example, to avoid typing `{{ site.
 ```
 
 and refer to it as `{{ce}}`.
+
+## Good to know
+
+### `search_only_key`
+
+Reference: {{ site.algolia.search_only_key }}
+
+This key corresponds to the [Search-only API key](https://www.algolia.com/doc/guides/security/api-keys/#search-only-api-key) in Algolia. It is safe to use in production front-end code. We use at every page using a layout `src/_includes/layout/header-scripts.html`. Technically, it is possible to move it to the devdocs-theme, but this would require to move the entire block of parameters for `algolia`, because Jekyll configuration parameters are merged by overwriting, not by combining.
