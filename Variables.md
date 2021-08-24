@@ -48,7 +48,75 @@ Every topic is a [page object](https://jekyllrb.com/docs/pages/). Page parameter
 - Default parameters are natively defined by Jekyll. Examples: `{{ page.path }}`, `{{ page.content }}`, `{{ page.url }}`. Default parameters can be overridden by plugins.
 - Custom parameters can be added to multiple pages using plugins. Examples: `{{ page.github_path }}`, `{{ page.last_modified_at }}`, `{{ page.baseurl }}`
 - Custom parameters can be added to multiple pages using `defaults` in the `_config.yml`. Examples: `{{ page.guide_version }}`, `{{ page.github_repo }}`
-- Custom parameters can be added to a single page using [front matter](https://jekyllrb.com/docs/front-matter/). Examples: {{ page.title }}, {{ page.group }}. A value from front matter has the highest priority over above types of assignments.
+- Custom parameters can be added to a single page using [front matter](https://jekyllrb.com/docs/front-matter/). Examples: `{{ page.title }}`, `{{ page.group }}`. A value from front matter has the highest priority over above types of assignments.
+
+### Versionless and versioned pages
+
+#### Versionless
+
+Versionless are pages that do not contain a guide version in source path.
+
+Example: `src/cloud/bk-cloud.md`. Page URL: `https://devdocs.magento.com/cloud/bk-cloud.html`
+
+#### __Versioned__
+
+Versioned are pages that include a guide version in path.
+
+Example of 2.4 source page: `src/guides/v2.4/install-gde/install-flow-diagram.md`. Page URL: `https://devdocs.magento.com/guides/v2.4/install-gde/install-flow-diagram.html`
+
+Example of 2.3 source page: `src/guides/v2.3/install-gde/install-flow-diagram.md`. Page URL: `https://devdocs.magento.com/guides/v2.3/install-gde/install-flow-diagram.html`
+
+Different types of pages can link between each other. Depending on a source page and a destination page of the link, it will require different variables.
+
+#### Linking from any page to versionless page
+
+_TIP: Replace `https://devdocs.magento.com` with `{{ site.baseurl }}`_
+
+Example 1. Linking from `src/guides/v2.4/install-gde/install-flow-diagram.md` to `https://devdocs.magento.com/cloud/bk-cloud.html`:
+
+```
+{{ site.baseurl }}/cloud/bk-cloud.html
+```
+
+Example 2. Linking from `src/cloud/bk-cloud.md` to `https://devdocs.magento.com/cloud/architecture/cloud-architecture.html`:
+
+```
+{{ site.baseurl }}/cloud/architecture/cloud-architecture.html
+```
+
+#### Linking from a versioned page to a versioned page
+
+Example 1. Linking from `src/guides/v2.4/install-gde/install-flow-diagram.md` to `https://devdocs.magento.com/guides/v2.4/install-gde/system-requirements.html`:
+
+```
+{{ page.baseurl }}/install-gde/system-requirements.html
+```
+
+It will be automatically converted to appropriate version when converted to HTML. In 2.4 topic, to `https://devdocs.magento.com/guides/v2.4/install-gde/system-requirements.html`; in 2.3 topic, to `https://devdocs.magento.com/guides/v2.3/install-gde/system-requirements.html`; etc.
+
+Example 2. Linking from `src/guides/v2.4/install-gde/install-flow-diagram.md` to `https://devdocs.magento.com/guides/v2.3/install-gde/system-requirements.html`:
+
+```
+{{ site.baseurl }}/guides/v2.3/install-gde/system-requirements.html
+```
+
+Use version explicitly when linking between different versions.
+
+#### Linking from a versionless page to  a versioned page
+
+Example 1. Linking from `src/cloud/architecture/cloud-architecture.md` to `https://devdocs.magento.com/guides/v2.4/install-gde/install-flow-diagram.html` (latest):
+
+```
+{{ site.baseurl }}{{ site.gdeurl }}/install-gde/install-flow-diagram.html
+```
+
+This will always link to a latest version of `.../install-gde/install-flow-diagram.html`.
+
+Example 2. Linking from `src/cloud/architecture/cloud-architecture.md` to `https://devdocs.magento.com/guides/v2.3/install-gde/install-flow-diagram.html` (not latest):
+
+```
+{{ site.baseurl }}/guides/v2.3/install-gde/install-flow-diagram.html
+```
 
 ## Local
 
