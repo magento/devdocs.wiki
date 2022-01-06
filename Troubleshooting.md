@@ -8,15 +8,19 @@ No signed agreements were found. ...
 
 Check if you entered your GitHub username correctly. [Example solution](https://github.com/magento/devdocs/pull/6871#issuecomment-599610708).
 
+## The file doesn’t exist but the page-builder/ folder is a separate repo - but it’s not updating. How can I force a pull/update to get the file in question?
+
+Run in your terminal `rake update:all`.
+
 ## When I run `rake update:all`, git notifies me that I have to commit something
 
-`rake update:all` runs `git pull` on default branches for repositories. Default branches are the branches defined in the `Docfile.yml`. They are always protected. *Direct committing into protected branches are strictly forbidden.* And there is a reason for it. When you add a commit to your default branch, you cannot push it, BUT that commit will become a part of your new branch.
+`rake update:all` runs `git pull` on default branches for repositories. Default branches are the branches defined in the `Docfile.yml`. They are always protected. *Direct committing into protected branches is strictly forbidden.* And there is a reason for it. When you add a commit to your default branch, you cannot push it, BUT that commit will become a part of your new branch.
 
 When git shows you that there is something wrong after `rake update:all`, it means that content in your default branch has been changed. You never commit changes to a default branch!
 
 ### Okay, but I already committed such changes to a default branch
 
-Reset the corresponding default branches in devdocs and subrepositories where you directly added those commit.
+Reset the corresponding default branches in devdocs and subrepositories where you directly added those commits.
 
 #### On devdocs
 
