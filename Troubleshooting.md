@@ -10,7 +10,7 @@ Check if you entered your GitHub username correctly. [Example solution](https://
 
 ## The file doesn’t exist but the page-builder/ folder is a separate repo - but it’s not updating. How can I force a pull/update to get the file in question?
 
-Run in your terminal `rake update:all`.
+Run in your terminal `rake update:all`. Also, applicable to other subrepositories: `mbi` and `mftf`.
 
 ## When I run `rake update:all`, git notifies me that I have to commit something
 
