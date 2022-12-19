@@ -9,6 +9,7 @@
 * [Variables](https://github.com/magento/devdocs/wiki/Variables)
 * [Banners](https://github.com/magento/devdocs/wiki/Banners)
 * [Troubleshooting](https://github.com/magento/devdocs/wiki/Troubleshooting)
+* [Migration](https://github.com/magento/devdocs/wiki/Migration)
 ***
 ### Projects
 
